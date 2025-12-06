@@ -34,4 +34,7 @@ for i in range(6):
 buton = tk.Button(pencere, text="Yeni Kombinasyon", command=yeni_kombinasyon)
 buton.grid(row=1, column=0, columnspan=6, pady=10)
 
-pencere.mainloop()
+
+if __name__ == "__main__":
+    yeni_kombinasyon() # Pencere açılınca hemen bir kombinasyon gösterir
+    pencere.mainloop()
